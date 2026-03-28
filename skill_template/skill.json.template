@@ -1,0 +1,23 @@
+{
+  "name": "{{skill_name}}",
+  "version": "1.0.0",
+  "description": "{{description}}",
+  "author": "{{author}}",
+  "entry": "skill.py",
+  "functions": [
+    {
+      "name": "execute",
+      "description": "执行{{display_name}}",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "param1": {
+            "type": "string",
+            "description": "参数1描述"
+          }
+        },
+        "required": ["param1"]
+      }
+    }
+  ]
+}

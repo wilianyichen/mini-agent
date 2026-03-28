@@ -1,0 +1,10 @@
+{
+  "name": "example-skill",
+  "description": "示例技能，展示如何编写可执行技能",
+  "version": "1.0.0",
+  "author": "mini-agent",
+  "metadata": {
+    "tags": ["example", "template"],
+    "dependencies": []
+  }
+}

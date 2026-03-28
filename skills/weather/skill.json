@@ -1,0 +1,11 @@
+{
+  "name": "weather",
+  "description": "获取全球城市天气信息，支持当前天气和预报",
+  "version": "1.0.0",
+  "author": "mini-agent",
+  "metadata": {
+    "tags": ["weather", "api", "utility"],
+    "dependencies": [],
+    "requires_internet": true
+  }
+}

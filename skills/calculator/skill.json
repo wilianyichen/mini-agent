@@ -1,0 +1,10 @@
+{
+  "name": "calculator",
+  "description": "计算器技能，支持基础数学运算和表达式计算",
+  "version": "1.0.0",
+  "author": "mini-agent",
+  "metadata": {
+    "tags": ["math", "utility", "calculator"],
+    "dependencies": []
+  }
+}

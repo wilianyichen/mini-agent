@@ -1,0 +1,79 @@
+{
+  "_comment": "复制此文件为 agent.json 并填写你的配置",
+  
+  "id": "mini-agent",
+  "name": "Mini Agent",
+  "description": "我的极简Agent",
+  "workspace_dir": "./workspace",
+  
+  "llm": {
+    "_comment_provider": "支持: openai, anthropic, 或任何兼容OpenAI格式的API",
+    "provider": "openai",
+    
+    "_comment_base_url": "API基础URL",
+    "base_url": "https://api.openai.com/v1",
+    
+    "_comment_api_key": "你的API密钥",
+    "api_key": "sk-your-api-key-here",
+    
+    "_comment_model": "模型名称",
+    "model": "gpt-4o-mini",
+    
+    "_comment_alias": "配置别名，方便切换多套配置",
+    "alias": "default"
+  },
+  
+  "_comment_examples": {
+    "openai_compatible": {
+      "provider": "openai",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": "sk-xxx",
+      "model": "deepseek-chat",
+      "alias": "deepseek"
+    },
+    "anthropic": {
+      "provider": "anthropic",
+      "base_url": "https://api.anthropic.com",
+      "api_key": "sk-ant-xxx",
+      "model": "claude-3-sonnet-20240229",
+      "alias": "claude"
+    }
+  },
+  
+  "memory": {
+    "dialog_level": {
+      "enabled": true,
+      "max_messages": 20
+    },
+    "session_level": {
+      "enabled": true,
+      "file": "memory/session_buffer.md"
+    },
+    "long_term": {
+      "enabled": true,
+      "storage": "memory/long_term/"
+    }
+  },
+  
+  "skills": {
+    "auto_load": true,
+    "skills_dir": "./skills",
+    "enabled_skills": ["*"]
+  },
+  
+  "tools": {
+    "file_operations": {
+      "read_file": true,
+      "write_file": true,
+      "edit_file": true,
+      "glob_search": true,
+      "grep_search": true
+    },
+    "system": {
+      "execute_shell": true,
+      "get_current_time": true
+    }
+  },
+  
+  "system_prompt": "你是一个极简Agent助手。\n1. 使用工具完成任务\n2. 自动加载并使用合适的技能\n3. 维护三层记忆系统\n4. 回复简洁明了"
+}
